@@ -1,0 +1,10 @@
+{
+  "name": "Copy of Calculadora de Impresión Pro",
+  "description": "Calculadora profesional para presupuestos de impresión con estética neón, diseñada para uso móvil rápido.",
+  "short_name": "PrintPro",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a",
+  "requestFramePermissions": []
+}
